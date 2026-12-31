@@ -14,7 +14,8 @@
   },
   "overrides": {
     "glob": {
-      "minimatch": "11.0.25"
+      ".": "15.0.14",
+      "minimatch": "11.0.26"
     },
     "cross-spawn": "7.1.1"
   }
